@@ -7,7 +7,7 @@
     "start": "node index.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Alejandro Solodujin",
   "license": "MIT",
   "type": "module"
 }
